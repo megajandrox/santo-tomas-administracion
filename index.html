@@ -1,0 +1,1238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Barrio Santo Tomás — Selección de Administración (Instructivo y Avance)</title>
+  <style>
+    :root {
+      --bg: #f6f8f7;
+      --surface: #ffffff;
+      --surface-alt: #f0f4f1;
+      --primary: #1b4332;
+      --primary-light: #2d6a4f;
+      --primary-soft: #e6f2ec;
+      --accent: #b08946;
+      --accent-soft: #fbf5e8;
+      --text: #1c2421;
+      --text-muted: #52615b;
+      --border: #dce4df;
+      --ok-bg: #e7f6ec;
+      --ok-fg: #146c3a;
+      --warn-bg: #fef5e1;
+      --warn-fg: #8c5a00;
+      --no-bg: #fdecec;
+      --no-fg: #a62626;
+      --pending-bg: #eef1f4;
+      --pending-fg: #4b5563;
+      --radius: 12px;
+      --shadow: 0 2px 10px rgba(20, 40, 30, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.58;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Header */
+    .hero {
+      background: linear-gradient(135deg, #163628 0%, #245740 100%);
+      color: #ffffff;
+      padding: 2.2rem 1.5rem 2.6rem;
+      border-bottom: 4px solid var(--accent);
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    .hero-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #d8eadf;
+      background: rgba(255, 255, 255, 0.12);
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.55rem, 3vw, 2.2rem);
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero p.subtitle {
+      color: #d9e6df;
+      max-width: 720px;
+      font-size: 0.98rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 0.5rem;
+    }
+
+    .meta-pill {
+      font-size: 0.8rem;
+      color: #e4efe8;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      padding: 0.35rem 0.75rem;
+      border-radius: 8px;
+    }
+
+    .btn-row {
+      display: flex;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .btn-print {
+      display: inline-block;
+      text-decoration: none;
+      background: #ffffff;
+      color: var(--primary);
+      border: none;
+      padding: 0.52rem 0.9rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .btn-print.secondary {
+      background: rgba(255, 255, 255, 0.15);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      box-shadow: none;
+    }
+
+    .btn-print.secondary:hover {
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    .btn-print:hover {
+      background: #eef6f1;
+      transform: translateY(-1px);
+    }
+
+    /* Sticky Nav */
+    .nav-bar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      gap: 0.4rem;
+      overflow-x: auto;
+      padding: 0.65rem 0;
+      scrollbar-width: none;
+    }
+
+    .nav-inner::-webkit-scrollbar { display: none; }
+
+    .nav-link {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-weight: 600;
+      font-size: 0.88rem;
+      padding: 0.45rem 0.9rem;
+      border-radius: 8px;
+      white-space: nowrap;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .nav-link:hover, .nav-link.active {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    /* Main layout */
+    main {
+      padding: 1.8rem 0 3.5rem;
+    }
+
+    section {
+      margin-bottom: 2.5rem;
+      scroll-margin-top: 72px;
+    }
+
+    .section-header {
+      margin-bottom: 1.15rem;
+    }
+
+    .section-header h2 {
+      font-size: 1.38rem;
+      color: var(--primary);
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+    }
+
+    /* Privacy notice */
+    .notice-banner {
+      background: var(--accent-soft);
+      border: 1px solid #ead8b3;
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 0.9rem 1.1rem;
+      font-size: 0.88rem;
+      color: #5c4314;
+      margin-bottom: 1.6rem;
+    }
+
+    .notice-banner strong { color: #3f2d0a; }
+
+    /* KPI Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      box-shadow: var(--shadow);
+    }
+
+    .kpi-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+    }
+
+    .kpi-value {
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.2;
+    }
+
+    .kpi-sub {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 0.3rem;
+    }
+
+    /* Cards */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.35rem;
+      box-shadow: var(--shadow);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 1rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+
+    /* Stepper / Roadmap */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+      gap: 0.85rem;
+    }
+
+    .step-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .step-item.done {
+      border-color: #b7dfc6;
+      background: #f6fcf8;
+    }
+
+    .step-item.current {
+      border: 2px solid var(--primary-light);
+      background: #f2faf5;
+      box-shadow: 0 4px 12px rgba(27, 67, 50, 0.1);
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      font-size: 0.8rem;
+      font-weight: 700;
+      background: var(--pending-bg);
+      color: var(--pending-fg);
+    }
+
+    .step-item.done .step-num { background: var(--ok-bg); color: var(--ok-fg); }
+    .step-item.current .step-num { background: var(--primary); color: #ffffff; }
+
+    .step-title {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--text);
+    }
+
+    .step-desc {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .step-tag {
+      margin-top: auto;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding-top: 0.3rem;
+    }
+
+    .step-item.done .step-tag { color: var(--ok-fg); }
+    .step-item.current .step-tag { color: var(--primary); }
+    .step-item.upcoming .step-tag { color: var(--text-muted); }
+
+    /* Legal & Criteria cards */
+    .legal-box h3, .criteria-card h3 {
+      font-size: 1rem;
+      color: var(--primary);
+      margin-bottom: 0.45rem;
+    }
+
+    .legal-list {
+      padding-left: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      font-size: 0.92rem;
+    }
+
+    .criteria-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--primary-light);
+      border-radius: var(--radius);
+      padding: 1.1rem;
+    }
+
+    .criteria-num {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--primary-light);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 0.25rem;
+    }
+
+    .criteria-card p {
+      font-size: 0.87rem;
+      color: var(--text-muted);
+    }
+
+    /* Badges */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      padding: 0.22rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .b-ok { background: var(--ok-bg); color: var(--ok-fg); }
+    .b-warn { background: var(--warn-bg); color: var(--warn-fg); }
+    .b-no { background: var(--no-bg); color: var(--no-fg); }
+    .b-pend { background: var(--pending-bg); color: var(--pending-fg); }
+
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      align-items: center;
+      margin-bottom: 1rem;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    /* Filter buttons */
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .filter-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 0.42rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    /* Table */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 760px;
+      font-size: 0.86rem;
+    }
+
+    thead th {
+      background: #edf3ef;
+      color: var(--primary);
+      font-weight: 700;
+      text-align: left;
+      padding: 0.85rem 0.9rem;
+      border-bottom: 2px solid var(--border);
+      vertical-align: bottom;
+    }
+
+    tbody td {
+      padding: 0.82rem 0.9rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover td { background: #fafcfb; }
+
+    td.crit-col {
+      font-weight: 700;
+      color: var(--text);
+      width: 20%;
+      background: #f9fbfa;
+    }
+
+    .cell-note {
+      display: block;
+      margin-top: 0.3rem;
+      color: var(--text-muted);
+      font-size: 0.81rem;
+      line-height: 1.42;
+    }
+
+    /* Candidate cards */
+    .cand-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1rem;
+      margin-top: 1.25rem;
+    }
+
+    .cand-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.2rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+    }
+
+    .cand-card.hidden { display: none; }
+
+    .cand-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+    .cand-title {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .cand-meta {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .cand-list {
+      padding-left: 1.05rem;
+      font-size: 0.85rem;
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      gap: 0.32rem;
+    }
+
+    .cand-next {
+      margin-top: auto;
+      background: var(--surface-alt);
+      border-radius: 8px;
+      padding: 0.65rem 0.8rem;
+      font-size: 0.82rem;
+      color: var(--text);
+    }
+
+    .cand-next strong { color: var(--primary); }
+
+    /* Evaluation axes */
+    .axes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 0.9rem;
+    }
+
+    .axis-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.1rem;
+    }
+
+    .axis-card h3 {
+      font-size: 0.94rem;
+      color: var(--primary);
+      margin-bottom: 0.35rem;
+    }
+
+    .axis-card p {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    details.faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.95rem 1.15rem;
+      box-shadow: var(--shadow);
+    }
+
+    details.faq-item summary {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--primary);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    details.faq-item summary::after {
+      content: "+";
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--primary-light);
+    }
+
+    details.faq-item[open] summary::after { content: "−"; }
+
+    details.faq-item p {
+      margin-top: 0.65rem;
+      font-size: 0.89rem;
+      color: var(--text-muted);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 1.4rem 0;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    /* Print / PDF Styles */
+    @page {
+      size: A4 portrait;
+      margin: 10mm 10mm 11mm 10mm;
+    }
+
+    @media print {
+      body { background: #ffffff; font-size: 9.2pt; line-height: 1.42; }
+      .nav-bar, .btn-print, .btn-row, .filter-row { display: none !important; }
+      .hero {
+        background: #1b4332 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        padding: 1rem 1.1rem 1.1rem;
+        border-radius: 8px;
+        margin-bottom: 0.75rem;
+      }
+      .hero-top { flex-wrap: nowrap; align-items: center; }
+      .hero h1 { font-size: 16pt; margin-bottom: 0.25rem; }
+      .hero p.subtitle { font-size: 8.8pt; }
+      .eyebrow { font-size: 7pt; padding: 0.2rem 0.55rem; margin-bottom: 0.4rem; }
+      .meta-pill { font-size: 7.2pt; padding: 0.22rem 0.55rem; white-space: nowrap; }
+      .container { max-width: 100%; padding: 0; }
+      main { padding: 0; }
+      section { margin-bottom: 1rem; }
+      .section-header { margin-bottom: 0.55rem; break-after: avoid; }
+      .section-header h2 { font-size: 12.2pt; margin-bottom: 0.12rem; }
+      .section-header p { font-size: 8.4pt; }
+      .notice-banner { padding: 0.6rem 0.85rem; font-size: 8pt; margin-bottom: 0.9rem; }
+      .kpi-grid { grid-template-columns: repeat(4, 1fr); gap: 0.48rem; margin-bottom: 0.55rem; }
+      .kpi-card { padding: 0.52rem 0.65rem; }
+      .kpi-label { font-size: 6.6pt; margin-bottom: 0.14rem; }
+      .kpi-value { font-size: 11.8pt; }
+      .kpi-sub { font-size: 7pt; margin-top: 0.14rem; }
+      .steps-grid { grid-template-columns: repeat(3, 1fr); gap: 0.45rem; }
+      .step-item { padding: 0.5rem 0.65rem; gap: 0.18rem; }
+      .step-num { width: 20px; height: 20px; font-size: 7.2pt; }
+      .step-title { font-size: 8.1pt; }
+      .step-desc { font-size: 7.1pt; line-height: 1.3; }
+      .step-tag { font-size: 6.6pt; padding-top: 0.12rem; }
+      .grid-2 { grid-template-columns: 1fr 1fr; gap: 0.65rem; }
+      .grid-3 { grid-template-columns: repeat(3, 1fr); gap: 0.45rem; }
+      .axes-grid { grid-template-columns: repeat(3, 1fr); gap: 0.55rem; }
+      .cand-grid { grid-template-columns: 1fr 1fr; gap: 0.52rem; margin-top: 0.4rem; }
+      .card, .axis-card { padding: 0.72rem 0.82rem; }
+      .criteria-card { padding: 0.52rem 0.65rem; }
+      .criteria-card h3 { font-size: 8.4pt; margin-bottom: 0.18rem; }
+      .criteria-num { font-size: 6.5pt; margin-bottom: 0.1rem; }
+      .cand-card { padding: 0.62rem 0.72rem; gap: 0.42rem; }
+      .cand-title { font-size: 9pt; }
+      .cand-meta { font-size: 7.2pt; }
+      .cand-next { padding: 0.45rem 0.6rem; }
+      .legal-list { font-size: 8.2pt; gap: 0.35rem; }
+      .criteria-card p { font-size: 7.2pt; line-height: 1.32; }
+      .axis-card p, .cand-list, .cand-next { font-size: 7.5pt; line-height: 1.34; }
+      .card, .kpi-card, .step-item, .criteria-card, .cand-card, .axis-card, details.faq-item {
+        box-shadow: none !important;
+        break-inside: avoid;
+      }
+      .page-break { page-break-before: always; break-before: page; }
+      .table-wrap { overflow: visible !important; box-shadow: none !important; }
+      table {
+        table-layout: fixed;
+        min-width: 0 !important;
+        width: 100% !important;
+        font-size: 7.5pt;
+      }
+      thead th { padding: 0.45rem 0.42rem; font-size: 7.6pt; word-wrap: break-word; }
+      tbody td { padding: 0.42rem 0.42rem; word-wrap: break-word; overflow-wrap: break-word; }
+      tbody tr { break-inside: avoid; }
+      td.crit-col, thead th:first-child { width: 16%; }
+      thead th:not(:first-child) { width: 21%; }
+      .badge {
+        white-space: normal;
+        font-size: 6.7pt;
+        padding: 0.14rem 0.38rem;
+        line-height: 1.2;
+      }
+      .cell-note { font-size: 7.2pt; line-height: 1.3; margin-top: 0.2rem; }
+      .legend { margin-bottom: 0.5rem; font-size: 7.6pt; }
+      .badge, .step-item, .notice-banner, thead th, td.crit-col, .cand-next {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .cand-card.hidden { display: flex !important; }
+      .faq-list { gap: 0.42rem; }
+      details.faq-item { display: block; padding: 0.5rem 0.72rem; }
+      details.faq-item summary { font-size: 8.2pt; }
+      details.faq-item > p { display: block !important; font-size: 7.5pt; margin-top: 0.22rem; line-height: 1.34; }
+      details.faq-item summary::after { display: none; }
+      footer { padding: 0.5rem 0 0; font-size: 7.2pt; margin-top: 0.55rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-top">
+      <div>
+        <span class="eyebrow">Barrio Santo Tomás · Derqui, Pilar</span>
+        <h1>Selección de Nueva Administración</h1>
+        <p class="subtitle">
+          Instructivo del proceso y estado de avance del relevamiento de administradoras candidatas, iniciado a partir del pedido de la administración actual (URBIS S.A.) de avanzar hacia un reemplazo ordenado y transparente.
+        </p>
+      </div>
+      <div class="hero-actions">
+        <span class="meta-pill">Actualizado: 30 de diciembre de 2026</span>
+        <span class="meta-pill">Documento institucional · Sin datos sensibles</span>
+        <div class="btn-row">
+          <a class="btn-print" href="./Barrio_Santo_Tomas_Proceso_y_Avance_Administradoras.pdf" download>Descargar PDF</a>
+          <button class="btn-print secondary" onclick="window.print()">Imprimir</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav-bar" aria-label="Secciones principales">
+    <div class="container nav-inner">
+      <a class="nav-link active" href="#resumen">Resumen de Avance</a>
+      <a class="nav-link" href="#criterios">5 Criterios Base</a>
+      <a class="nav-link" href="#instructivo">Instructivo del Proceso</a>
+      <a class="nav-link" href="#matriz">Matriz Comparativa</a>
+      <a class="nav-link" href="#candidatas">Detalle por Candidata</a>
+      <a class="nav-link" href="#faq">Preguntas Frecuentes</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="notice-banner">
+      <strong>Nota de alcance y privacidad:</strong> Esta publicación presenta exclusivamente información institucional y criterios objetivos de avance. Por transparencia y resguardo del proceso, <strong>no incluye presupuestos ni montos económicos, CUITs, datos personales, información fiscal/bancaria privada ni documentación interna</strong>. Las propuestas económicas finales se compararán en igualdad de condiciones al conformarse la terna para la votación vinculante.
+    </div>
+
+    <!-- RESUMEN -->
+    <section id="resumen">
+      <div class="section-header">
+        <h2>1. Estado de Avance General</h2>
+        <p>Fotografía actual del trabajo que lleva adelante la Comisión de vecinos para conformar una terna comparable.</p>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label">Etapa Actual</div>
+          <div class="kpi-value">Etapa 2 de 6</div>
+          <div class="kpi-sub">Relevamiento inicial y preselección documental</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Candidatas Relevadas</div>
+          <div class="kpi-value">4 empresas</div>
+          <div class="kpi-sub">Evaluadas bajo los mismos 5 requisitos base</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Perfil Prioritario</div>
+          <div class="kpi-value">2 de 4</div>
+          <div class="kpi-sub">Buscando sumar una 5.ª candidata para completar la terna</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Decisión Final</div>
+          <div class="kpi-value">Votación</div>
+          <div class="kpi-sub">Encuesta vinculante realizada por URBIS</div>
+        </div>
+      </div>
+
+      <div class="steps-grid" aria-label="Etapas del proceso">
+        <div class="step-item done">
+          <span class="step-num">1</span>
+          <div class="step-title">Criterios de Selección</div>
+          <div class="step-desc">Definición de 5 filtros base y cuestionario estándar para evaluar a todas por igual.</div>
+          <div class="step-tag">✓ Completada</div>
+        </div>
+        <div class="step-item current">
+          <span class="step-num">2</span>
+          <div class="step-title">Relevamiento y Preselección</div>
+          <div class="step-desc">Contacto inicial con administradoras, análisis de escala, zona y requisitos base.</div>
+          <div class="step-tag">● En curso</div>
+        </div>
+        <div class="step-item upcoming">
+          <span class="step-num">3</span>
+          <div class="step-title">Validación Documental</div>
+          <div class="step-desc">Verificación de matrícula RPAC vigente, respaldo societario y referencias de otros barrios.</div>
+          <div class="step-tag">Siguiente paso</div>
+        </div>
+        <div class="step-item upcoming">
+          <span class="step-num">4</span>
+          <div class="step-title">Visitas y Entrevistas</div>
+          <div class="step-desc">Recorrida por Santo Tomás y aplicación del mismo cuestionario a todas las finalistas.</div>
+          <div class="step-tag">Enero 2027</div>
+        </div>
+        <div class="step-item upcoming">
+          <span class="step-num">5</span>
+          <div class="step-title">Terna Comparable</div>
+          <div class="step-desc">Armado de comparativo final homogéneo y presentación informativa a propietarios.</div>
+          <div class="step-tag">Pre-Votación</div>
+        </div>
+        <div class="step-item upcoming">
+          <span class="step-num">6</span>
+          <div class="step-title">Votación y Transición</div>
+          <div class="step-desc">Elección por encuesta vinculante realizada por URBIS S.A. y traspaso ordenado.</div>
+          <div class="step-tag">Instancia vinculante</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 CRITERIOS BASE -->
+    <section id="criterios">
+      <div class="section-header">
+        <h2>2. Los 5 Criterios Base de Preselección</h2>
+        <p>Requisitos objetivos fijados por la Comisión para asegurar respaldo institucional y capacidad operativa acorde a Santo Tomás (~400 unidades).</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="criteria-card">
+          <div class="criteria-num">Criterio 1</div>
+          <h3>Inscripción Vigente en RPAC</h3>
+          <p>Matrícula vigente en el Registro Público de Administradores de Consorcios correspondiente y ausencia de sanciones activas.</p>
+        </div>
+        <div class="criteria-card">
+          <div class="criteria-num">Criterio 2</div>
+          <h3>Figura Jurídica S.R.L. o S.A.</h3>
+          <p>Sociedad comercial formalmente constituida (evitando dependencia unipersonal) con informes comerciales y fiscales sin observaciones relevantes.</p>
+        </div>
+        <div class="criteria-card">
+          <div class="criteria-num">Criterio 3</div>
+          <h3>Escala Comprobable (+300 UF)</h3>
+          <p>Experiencia demostrable administrando al menos 3 barrios de más de 300 unidades funcionales durante 5 años o más.</p>
+        </div>
+        <div class="criteria-card">
+          <div class="criteria-num">Criterio 4</div>
+          <h3>Presencia Operativa en Pilar</h3>
+          <p>Actividad real en barrios privados de Zona Pilar / corredor Norte para garantizar presencia física frecuente y conocimiento de proveedores locales.</p>
+        </div>
+        <div class="criteria-card">
+          <div class="criteria-num">Criterio 5</div>
+          <h3>Equipo Multidisciplinario</h3>
+          <p>Estructura comprobable en las áreas contable, legal, RRHH y operativa, con esquema de back-up para no depender de una sola persona.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSTRUCTIVO DEL PROCESO -->
+    <section id="instructivo" class="page-break">
+      <div class="section-header">
+        <h2>3. Instructivo del Proceso de Selección</h2>
+        <p>Por qué iniciamos esta búsqueda, cómo evaluamos a cada candidata y qué ejes se revisan en las entrevistas.</p>
+      </div>
+
+      <div class="grid-2" id="origen-proceso">
+        <div class="card legal-box">
+          <h3>Motivo de la Búsqueda y Transparencia</h3>
+          <ul class="legal-list">
+            <li><strong>Pedido de la administración actual (URBIS S.A.):</strong> La búsqueda de un cambio de administración responde al <strong>pedido expreso de la propia administración actual (URBIS S.A.)</strong> de que el barrio avance en la selección de un reemplazo.</li>
+            <li><strong>Objetivo del proceso:</strong> Aprovechar esta instancia para elegir con tiempo y rigor una administración acorde a la escala actual de Santo Tomás (~400 unidades), evitando decisiones apuradas.</li>
+            <li><strong>Rol de la Comisión:</strong> Relevar candidatas bajo criterios objetivos, validar documentación y referencias reales, y conformar una <strong>terna comparable</strong> para presentar a los vecinos.</li>
+            <li><strong>Decisión final por encuesta vinculante:</strong> La elección definitiva se realizará mediante <strong>encuesta vinculante realizada por URBIS S.A.</strong> —el mismo mecanismo utilizado hasta ahora para todas las votaciones vinculantes del barrio—, asegurando que los vecinos cuenten previamente con información clara y homogénea sobre las finalistas.</li>
+          </ul>
+        </div>
+
+        <div class="card legal-box">
+          <h3>Cómo se Evalúa a Cada Candidata</h3>
+          <ul class="legal-list">
+            <li><strong>Misma vara para todas:</strong> Cada empresa responde al mismo cuestionario estandarizado y debe acreditar respaldo documental antes de integrar la terna.</li>
+            <li><strong>Comparación homogénea ("manzanas con manzanas"):</strong> En la etapa económica se exige que todas informen el costo final integral para el consorcio, aclarando qué incluye (liquidación de sueldos, software de gestión, trámites iniciales) y bajo qué índice se actualiza.</li>
+            <li><strong>Referencias reales:</strong> Se consultan directamente Consejos de Administración de otros barrios privados de escala similar administrados por cada firma.</li>
+            <li><strong>Plan de traspaso desde URBIS:</strong> A cada candidata finalista se le solicita su cronograma de desembarco, auditoría de corte inicial y continuidad operativa de servicios sin interrupciones para el barrio.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="margin-top: 1.15rem;">
+        <h3 style="font-size: 1.02rem; color: var(--primary); margin-bottom: 0.7rem;">5 Ejes del Cuestionario Estándar de Entrevistas</h3>
+        <div class="axes-grid">
+          <div class="axis-card">
+            <h3>1. Equipo y Continuidad</h3>
+            <p>Administrador responsable asignado, cantidad de barrios a cargo, esquema real de back-up, frecuencia de visitas presenciales a Pilar y estructura contable, legal y de RRHH.</p>
+          </div>
+          <div class="axis-card">
+            <h3>2. Sistema y Transparencia</h3>
+            <p>Portal de propietarios, continuidad o migración ordenada desde Octavo Piso, acceso a comprobantes, conciliaciones mensuales auditables y tiempos de respuesta a vecinos.</p>
+          </div>
+          <div class="axis-card">
+            <h3>3. Transición Ordenada</h3>
+            <p>Experiencia en traspasos desde otra administración, auditoría de corte inicial, resguardo de libros y documentación, cuentas, gestiones en curso y plan de desembarco.</p>
+          </div>
+          <div class="axis-card">
+            <h3>4. Proveedores y Personal</h3>
+            <p>Mecanismo de licitaciones y comparativas de presupuestos (seguridad, espacios verdes, mantenimiento) y control mensual de ART, seguros y cargas sociales.</p>
+          </div>
+          <div class="axis-card">
+            <h3>5. Presupuesto y Expensas</h3>
+            <p>Presupuesto anual vs. real por rubro, separación estricta entre gastos ordinarios y extraordinarios, previsión de paritarias/estacionalidad, plan de cuentas claro y política de Fondo de Reserva.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MATRIZ COMPARATIVA -->
+    <section id="matriz" class="page-break">
+      <div class="section-header">
+        <h2>4. Matriz Comparativa (Estado Actual)</h2>
+        <p>Evaluación preliminar de las 4 administradoras relevadas hasta el 30/12/2026 frente a los 5 criterios base y variables operativas públicas.</p>
+      </div>
+
+      <div class="legend">
+        <strong>Referencias:</strong>
+        <span class="badge b-ok">✓ Cumple</span>
+        <span class="badge b-warn">◐ Parcial / En validación</span>
+        <span class="badge b-no">✕ No cumple</span>
+        <span class="badge b-pend">○ Pendiente de relevamiento</span>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Criterio / Aspecto</th>
+              <th>1. Comba y Asociados S.R.L.</th>
+              <th>2. Administración Zaputovich</th>
+              <th>3. Bittar Administraciones S.R.L.</th>
+              <th>4. AICAF (A. Furgiuele)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="crit-col">1. Inscripción RPAC</td>
+              <td>
+                <span class="badge b-warn">◐ A validar</span>
+                <span class="cell-note">No incluida en presentación inicial; se solicitará constancia vigente.</span>
+              </td>
+              <td>
+                <span class="badge b-warn">◐ A validar</span>
+                <span class="cell-note">Sin número informado en la documentación inicial; constancia pendiente.</span>
+              </td>
+              <td>
+                <span class="badge b-warn">◐ Informada / A validar</span>
+                <span class="cell-note">Informó número de matrícula; resta verificar constancia vigente.</span>
+              </td>
+              <td>
+                <span class="badge b-no">✕ No vigente hoy</span>
+                <span class="cell-note">Indicó estar gestionando la renovación; sin constancia acreditada.</span>
+              </td>
+            </tr>
+            <tr>
+              <td class="crit-col">2. Figura S.R.L. / S.A. y respaldo</td>
+              <td>
+                <span class="badge b-warn">◐ Es S.R.L. / A validar</span>
+                <span class="cell-note">Opera como S.R.L.; resta validar documentación societaria e informes comerciales.</span>
+              </td>
+              <td>
+                <span class="badge b-no">✕ Sin acreditar S.R.L./S.A.</span>
+                <span class="cell-note">No consta razón social societaria en la documentación presentada; requiere aclaración previa.</span>
+              </td>
+              <td>
+                <span class="badge b-warn">◐ Es S.R.L. / A validar</span>
+                <span class="cell-note">Opera como S.R.L. con larga trayectoria; resta completar informes formales.</span>
+              </td>
+              <td>
+                <span class="badge b-no">✕ No cumple sociedad</span>
+                <span class="cell-note">No acreditó operar bajo figura societaria S.R.L. o S.A.</span>
+              </td>
+            </tr>
+            <tr>
+              <td class="crit-col">3. Experiencia ≥ 3 barrios +300 UF (≥ 5 años)</td>
+              <td>
+                <span class="badge b-ok">✓ Cumple</span>
+                <span class="cell-note">Acredita 4 barrios de +300 UF con más de 5 años (ej. Talar del Lago 1, El Encuentro, Benquerencia, Albanueva).</span>
+              </td>
+              <td>
+                <span class="badge b-no">✕ Debajo del umbral</span>
+                <span class="cell-note">Cartera relevada concentrada en barrios y condominios de escala chica/mediana (menores a 300 UF).</span>
+              </td>
+              <td>
+                <span class="badge b-warn">◐ Gran escala / A completar</span>
+                <span class="cell-note">Administra barrios EIDICO de gran porte (Los Jazmines, Santa Teresa, San Agustín, Santa Clara); resta verificar antigüedad por barrio.</span>
+              </td>
+              <td>
+                <span class="badge b-no">✕ Sin barrios activos +300 UF</span>
+                <span class="cell-note">Cartera activa en condominios y barrios chicos/medianos (experiencia previa en un barrio mayor ya finalizada).</span>
+              </td>
+            </tr>
+            <tr>
+              <td class="crit-col">4. Presencia en zona Pilar</td>
+              <td>
+                <span class="badge b-ok">✓ Cumple</span>
+                <span class="cell-note">Administra 4 emprendimientos en Pilar (entre ellos Las Liebres, Villa Rosa, Village Golf y Buen Retiro).</span>
+              </td>
+              <td>
+                <span class="badge b-ok">✓ Cumple</span>
+                <span class="cell-note">Fuerte concentración operativa local en el partido de Pilar.</span>
+              </td>
+              <td>
+                <span class="badge b-ok">✓ Cumple</span>
+                <span class="cell-note">Administra en Pilar del Este (Los Jazmines) además del corredor Tigre/Villanueva.</span>
+              </td>
+              <td>
+                <span class="badge b-ok">✓ Cumple</span>
+                <span class="cell-note">Oficina y actividad operativa en zona Pilar / Del Viso.</span>
+              </td>
+            </tr>
+            <tr>
+              <td class="crit-col">5. Equipo multidisciplinario</td>
+              <td>
+                <span class="badge b-warn">◐ Estructura amplia / A validar</span>
+                <span class="cell-note">Declara áreas contable, RRHH, atención a propietarios y apoyo jurídico externo.</span>
+              </td>
+              <td>
+                <span class="badge b-warn">◐ Sin organigrama detallado</span>
+                <span class="cell-note">Declara áreas de servicio pero sin nómina ni esquema de back-up confirmado.</span>
+              </td>
+              <td>
+                <span class="badge b-pend">○ A relevar en visita</span>
+                <span class="cell-note">Organigrama, asignación de administrador y back-up a relevar en reunión.</span>
+              </td>
+              <td>
+                <span class="badge b-warn">◐ Estructura reducida</span>
+                <span class="cell-note">Gestión centralizada con apoyo contable y estudio legal externo; sin esquema de back-up informado.</span>
+              </td>
+            </tr>
+            <tr>
+              <td class="crit-col">Sistema de gestión / Portal</td>
+              <td>
+                <span class="badge b-warn">◐ Sistema propio</span>
+                <span class="cell-note">Requiere evaluar demo y plan de migración desde Octavo Piso.</span>
+              </td>
+              <td>
+                <span class="badge b-warn">◐ Plataformas externas</span>
+                <span class="cell-note">Opera con sistemas externos (ej. Simple Solutions / Country Cloud); alcance a confirmar.</span>
+              </td>
+              <td>
+                <span class="badge b-ok">✓ Usa Octavo Piso</span>
+                <span class="cell-note">Trabaja habitualmente con Octavo Piso, preservando el historial sin migración traumática.</span>
+              </td>
+              <td>
+                <span class="badge b-warn">◐ Plataforma externa</span>
+                <span class="cell-note">Opera con Simple Solutions; requiere evaluar migración desde Octavo Piso.</span>
+              </td>
+            </tr>
+            <tr>
+              <td class="crit-col">Estado en el proceso</td>
+              <td>
+                <span class="badge b-ok">Prioritaria · Entrevista</span>
+                <span class="cell-note">A coordinar validación documental, visita y propuesta homogénea.</span>
+              </td>
+              <td>
+                <span class="badge b-warn">En verificación</span>
+                <span class="cell-note">Propuesta recibida; pendiente confirmar requisitos societarios y de escala.</span>
+              </td>
+              <td>
+                <span class="badge b-ok">Prioritaria · Visita</span>
+                <span class="cell-note">Visita presencial al barrio a coordinar en enero; luego presenta propuesta.</span>
+              </td>
+              <td>
+                <span class="badge b-no">Fuera de requisitos base</span>
+                <span class="cell-note">Relevada en matriz; presenta 3 desvíos frente a los filtros base fijados.</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- FICHAS RESUMEN -->
+    <section id="candidatas" class="page-break">
+      <div class="section-header">
+        <h2>5. Síntesis Institucional por Candidata</h2>
+        <p>Resumen ejecutivo de fortalezas, puntos a validar y próximo paso para cada firma relevada.</p>
+      </div>
+
+      <div class="filter-row" role="group" aria-label="Filtrar candidatas">
+        <button class="filter-btn active" data-filter="all">Todas (4)</button>
+        <button class="filter-btn" data-filter="priority">Perfil prioritario (2)</button>
+        <button class="filter-btn" data-filter="verify">En verificación (1)</button>
+        <button class="filter-btn" data-filter="out">Fuera de filtros base (1)</button>
+      </div>
+
+      <div class="cand-grid">
+        <article class="cand-card" data-status="priority">
+          <div class="cand-head">
+            <div>
+              <div class="cand-title">1. Administración Comba y Asociados S.R.L.</div>
+              <div class="cand-meta">Trayectoria declarada: ~25 años en barrios privados</div>
+            </div>
+            <span class="badge b-ok">Prioritaria</span>
+          </div>
+          <ul class="cand-list">
+            <li><strong>Fortalezas:</strong> Cumple holgadamente la escala (+300 UF por +5 años en 4 barrios), opera en Pilar y declara estructura profesional amplia (contable, RRHH y atención).</li>
+            <li><strong>A validar:</strong> Constancia RPAC vigente, documentación societaria/comercial, referencias de Consejos y esquema de migración desde Octavo Piso.</li>
+          </ul>
+          <div class="cand-next">
+            <strong>Próximo paso:</strong> Coordinar entrevista formal, solicitar documentación respaldatoria y propuesta bajo formato estándar.
+          </div>
+        </article>
+
+        <article class="cand-card" data-status="verify">
+          <div class="cand-head">
+            <div>
+              <div class="cand-title">2. Administración Zaputovich</div>
+              <div class="cand-meta">Trayectoria declarada: desde 2018 · Foco local Pilar</div>
+            </div>
+            <span class="badge b-warn">En verificación</span>
+          </div>
+          <ul class="cand-list">
+            <li><strong>Fortalezas:</strong> Cercanía operativa hiper-local en Pilar y cobertura de trámites constitutivos iniciales post-Reglamento.</li>
+            <li><strong>Observaciones frente a filtros base:</strong> Cartera actual por debajo del umbral de 300 UF y pendiente de acreditar figura societaria S.R.L./S.A., matrícula RPAC y tamaño de equipo.</li>
+          </ul>
+          <div class="cand-next">
+            <strong>Próximo paso:</strong> Aclarar requisitos societarios, matrícula RPAC y dotación antes de definir si avanza a entrevista.
+          </div>
+        </article>
+
+        <article class="cand-card" data-status="priority">
+          <div class="cand-head">
+            <div>
+              <div class="cand-title">3. Bittar Administraciones S.R.L.</div>
+              <div class="cand-meta">S.R.L. constituida en 2007 · Experiencia en barrios EIDICO</div>
+            </div>
+            <span class="badge b-ok">Prioritaria</span>
+          </div>
+          <ul class="cand-list">
+            <li><strong>Fortalezas:</strong> Conoce de primera mano desarrollos EIDICO de gran escala (incluyendo Pilar del Este) y ya trabaja sobre Octavo Piso, evitando migración de sistema.</li>
+            <li><strong>A validar:</strong> Completar grilla de antigüedad por barrio, constancia RPAC vigente, organigrama/back-up y referencias de otros Consejos.</li>
+          </ul>
+          <div class="cand-next">
+            <strong>Próximo paso:</strong> Coordinar visita presencial a Santo Tomás en enero 2027 para recorrida y recepción de propuesta formal.
+          </div>
+        </article>
+
+        <article class="cand-card" data-status="out">
+          <div class="cand-head">
+            <div>
+              <div class="cand-title">4. AICAF (Alejandro Furgiuele)</div>
+              <div class="cand-meta">Zona Pilar / Del Viso · Relevamiento inicial completado</div>
+            </div>
+            <span class="badge b-no">Fuera de filtros</span>
+          </div>
+          <ul class="cand-list">
+            <li><strong>Fortalezas:</strong> Presencia física en zona Pilar y apoyo de estudio legal especializado en barrios cerrados.</li>
+            <li><strong>Desvíos frente a filtros base:</strong> No acredita sociedad S.R.L./S.A., matrícula RPAC pendiente de renovación y cartera activa sin barrios de +300 UF.</li>
+          </ul>
+          <div class="cand-next">
+            <strong>Estado:</strong> Registrada en el relevamiento general; se prioriza la agenda con firmas que cumplen los requisitos base de escala y respaldo societario.
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="section-header">
+        <h2>6. Preguntas Frecuentes</h2>
+        <p>Respuestas rápidas sobre cómo avanza la selección y cómo participan los propietarios.</p>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>¿Por qué no figuran montos ni honorarios en este informe de avance?</summary>
+          <p>Porque todavía estamos en etapa de relevamiento y visitas presenciales: no todas las candidatas presentaron su propuesta final y algunas cotizan distinto alcance (por ejemplo, incluyendo o no el software de gestión o la liquidación de sueldos). Cuando la terna finalista esté validada, se publicará un cuadro económico homogéneo en igualdad de condiciones antes de la votación vinculante.</p>
+        </details>
+
+        <details class="faq-item" open>
+          <summary>¿La Comisión elige directamente a la nueva administración?</summary>
+          <p>No. La Comisión realiza el relevamiento técnico, verifica antecedentes y referencias, y presenta una terna objetiva. La elección definitiva se realiza mediante encuesta vinculante realizada por URBIS S.A., tal como se hicieron hasta ahora todas las votaciones vinculantes del barrio, con toda la información de la terna previamente compartida.</p>
+        </details>
+
+        <details class="faq-item" open>
+          <summary>¿Se pueden sumar nuevas candidatas al relevamiento?</summary>
+          <p>Sí. De las 4 administradoras relevadas hasta el momento, 2 cumplen el perfil prioritario de escala y respaldo societario, por lo que el objetivo actual es sumar al menos una 5.ª candidata que permita completar una terna comparable de 3 finalistas. Toda nueva sugerencia se evalúa bajo los mismos 5 criterios base para garantizar equidad.</p>
+        </details>
+
+        <details class="faq-item" open>
+          <summary>¿Cómo se asegura una transición ordenada desde la administración actual?</summary>
+          <p>A todas las finalistas se les solicita experiencia comprobable en traspasos, plan de auditoría inicial, resguardo de libros y documentación del consorcio, y continuidad operativa en la gestión de expensas y proveedores.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>Barrio Santo Tomás</strong> · Proceso de Evaluación de Administradoras · Documento informativo de avance (versión institucional sin datos sensibles ni valores económicos).
+    </div>
+  </footer>
+
+  <script>
+    // Filtro interactivo de fichas
+    const buttons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.cand-card');
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        buttons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        cards.forEach((card) => {
+          const show = filter === 'all' || card.dataset.status === filter;
+          card.classList.toggle('hidden', !show);
+        });
+      });
+    });
+
+    // Resaltado activo en barra de navegación al hacer scroll
+    const navLinks = document.querySelectorAll('.nav-link');
+    const sections = Array.from(navLinks)
+      .map((link) => document.querySelector(link.getAttribute('href')))
+      .filter(Boolean);
+
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY + 110;
+      let currentId = sections[0]?.id;
+      for (const sec of sections) {
+        if (sec.offsetTop <= y) currentId = sec.id;
+      }
+      navLinks.forEach((link) => {
+        link.classList.toggle('active', link.getAttribute('href') === '#' + currentId);
+      });
+    }, { passive: true });
+  </script>
+</body>
+</html>
